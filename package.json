@@ -1,0 +1,22 @@
+{
+ "name": "vyuga-menu",
+ "private": true,
+ "version": "0.1.0",
+ "type": "module",
+ "scripts": {
+  "dev": "vite",
+  "build": "vite build",
+  "preview": "vite preview",
+  "server": "node server/server.js",
+  "lan": "vite --host"
+ },
+ "dependencies": {
+  "@fontsource/cormorant-sc": "^5.1.0",
+  "three": "^0.170.0",
+  "ws": "^8.18.0",
+  "vite": "^5.4.0"
+ },
+ "engines": {
+  "node": ">=18"
+ }
+}

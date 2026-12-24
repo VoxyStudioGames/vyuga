@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ВЬЮГА</title></head>
+<body>
+<canvas id="c"></canvas><div class="fx grain"></div><div class="fx vig"></div>
+<div id="gate"><p>Нажмите, чтобы войти</p><small>Лучше слушать в наушниках</small></div>
+<main id="menu" class="hidden">
+  <h1>ВЬЮГА</h1>
+  <p class="sub">психологический хоррор</p>
+  <nav>
+    <button data-act="new">Новая игра</button>
+    <button data-act="load">Загрузить</button>
+    <button data-act="multi">Мультиплеер</button>
+    <button data-act="settings">Настройки</button>
+    <button data-act="quit">Выйти</button>
+  </nav>
+</main>
+<section id="settings" class="panel hidden">
+  <h2>Настройки</h2>
+  <label>Громкость<input type="range" data-k="volume" min="0" max="100"><output></output></label>
+  <label>Чувствительность мыши<input type="range" data-k="sens" min="10" max="100"><output></output></label>
+  <label>Яркость<input type="range" data-k="brightness" min="60" max="150"><output></output></label>
+  <label>Качество эффектов<input type="range" data-k="quality" min="0" max="2" step="1"><output></output></label>
+  <label>Поле зрения<input type="range" data-k="fov" min="55" max="100"><output></output></label>
+  <label>Покачивание камеры<input type="range" data-k="bob" min="0" max="100"><output></output></label>
+  <label>Свечение (bloom)<input type="range" data-k="bloom" min="0" max="100"><output></output></label>
+  <label>Зернистость<input type="range" data-k="grain" min="0" max="100"><output></output></label>
+  <label>Виньетка<input type="range" data-k="vig" min="0" max="100"><output></output></label>
+  <label>Громкость ветра<input type="range" data-k="wind" min="0" max="100"><output></output></label>
+  <button data-act="back">Назад</button>
+</section>
+<section id="mp" class="panel hidden"><h2>Мультиплеер</h2>
+  <p>Запустите <i>npm run server</i> и <i>npm run lan</i> на ПК. Друзья (в т.ч. с телефона) открывают адрес вашего ПК в сети и вводят тот же код комнаты.</p>
+  <input id="room" maxlength="16" value="main" autocomplete="off"><p id="mpst"></p>
+  <button id="mpgo">Войти в комнату</button><button data-act="back">Назад</button></section>
+<section id="info" class="panel hidden"><h2></h2><p></p><button data-act="back">Назад</button></section>
+<footer id="foot" class="hidden"><span>VOX Studio</span><span>Версия 0.2</span></footer>
+<div id="intro"><div id="typed"></div></div>
+<div id="hotbar"><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div></div>
+<div id="touch"><div id="joy"><i></i></div><div id="lookz"></div><button id="bE">E</button><button id="bF">F</button><button id="bS">&raquo;</button></div>
+<div id="lid"></div><div id="sub"></div><div id="hint"></div><div id="obj"></div>
+<div id="fade"></div>
+<script type="module" src="/src/main.js"></script>
+</body></html>
